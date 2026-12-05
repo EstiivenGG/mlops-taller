@@ -1,4 +1,5 @@
 set shell := ["bash", "-cu"]
+set windows-shell := ["powershell.exe", "-NoLogo", "-NoProfile", "-Command"]
 
 workshop := "infra/workshop"
 
